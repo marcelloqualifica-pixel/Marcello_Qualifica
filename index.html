@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Relatorio de Erro</title>
+        <link rel="stylesheet" href="style_02.css">
+    </head>
+    
+    <body>
+        <div class="card">
+            <div class="card-conteudo">
+
+                <h1>Relatorio de erro</h1>
+                <br>
+                <h2>Nome do Programa: X</h2>
+                <br>
+                <h2>Sistem Operacional: Linux</h2>        
+                <br>
+                <h2>Memoria Ram: 16Gb</h2>
+                <br>
+                <h2>processador: AMD Ryzen Threadripper PRO 7995WX</h2>
+                <br>
+                <h2 class="Erro"> Erro 67!</h2>
+                <button id="btnDetalhes" onclick="MostrarDetalhes()">Mostrar Detalhes</button>
+                <div id="detalhes" class="detalhes" aria-hidden="true">
+                    <h3>Detalhes técnicos</h3>
+                    <p>Sessão: 0x1f4a9</p>
+                    <p>PID: 1234</p>
+                    <p>Stacktrace: funçãoA() → funçãoB() → funçãoC()</p>
+                    <pre>
+                        Error: Exceção não tratada\n    at funçãoC (app.js:45)\n    at funçãoB (app.js:30)
+                    </pre>
+                </div> 
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

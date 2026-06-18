@@ -1,0 +1,60 @@
+body {
+    text-align: center;
+}
+
+.Erro {
+color: #cc0000;
+}
+
+button {
+    background-color: #7c96eb;
+}
+
+button:hover {
+    background-color: #a31800;
+}
+
+.card {
+    background-color: #d4d4d4;
+    border-radius: 10px;
+    width: 1000px;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-conteudo .Erro {
+    color: #cc0000;
+}
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  display: flex;
+  align-items: center;   
+  justify-content: center; 
+}
+
+.detalhes{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0 20px;
+    background: #f8f9fb;
+    border-top: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.detalhes.open{
+    max-height: 400px;
+    padding: 16px 20px;
+}
+
+.detalhes pre{
+    background: #eef2ff;
+    padding: 8px;
+    border-radius: 6px;
+    overflow: auto;
+}
